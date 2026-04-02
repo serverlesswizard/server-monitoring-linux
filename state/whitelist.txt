@@ -1,0 +1,5 @@
+# ─── Trusted public IPs — will never be auto-blocked ────
+# Add your office/ISP public IPs below, one per line
+# Example:
+# 14.194.76.134    # Wyzmindz Office - Tata ISP
+# 103.21.58.200    # VPN Server
